@@ -1,5 +1,3 @@
-# Makeup-Sales-Analysis-Dashboard
-Interactive Excel dashboard analysing makeup sales, profitability, customer demographics and retail performance (2020–2025).
 # Makeup Sales Analysis Dashboard (2020–2025)
 
 An interactive retail sales analytics project developed using **Microsoft Excel and Tableau Public** to analyse makeup sales, profitability, customer purchasing patterns, and regional performance.
